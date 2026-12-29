@@ -20,8 +20,8 @@ random_seed
 CMakeLists.txt.user*
 *.unc-backup*
 .cmake/
-/.clang-format
 /compile_commands.json
+.ccls-cache
 .clangd
 .idea
 /cmake-build*
